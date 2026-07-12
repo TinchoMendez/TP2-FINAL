@@ -1,0 +1,24 @@
+{
+  "name": "tp2-final-martin-mendez-monsalvo-yatay",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TinchoMendez/TP2-FINAL.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TinchoMendez/TP2-FINAL/issues"
+  },
+  "homepage": "https://github.com/TinchoMendez/TP2-FINAL#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
